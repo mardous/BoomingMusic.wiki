@@ -1,6 +1,6 @@
 ## Why is the year not showing on some albums/songs, but it is showing in the tag editor?
 
-Android's MediaStore isn't capable of reading some ID3v2.4 tags. Only ID3v2.4 tags are fully supported.
+Android's MediaStore isn't capable of reading some ID3v2.4 tags. Only ID3v2.4 tags are fully supported. See [here](https://github.com/mardous/BoomingMusic/wiki/Miscellaneous#converting-id3v24-to-id3v23) for instructions.
 
 ## Aren't lyrics supposed to be downloaded automatically?
 
