@@ -1,0 +1,9 @@
+## Why is the year not showing on some albums/songs, but it is showing in the tag editor?
+
+Android's MediaStore isn't capable of reading some ID3v2.4 tags. Only ID3v2.4 tags are fully supported.
+
+## Aren't lyrics supposed to be downloaded automatically?
+
+Yes, they are, but not in the F-Droid release, only the Github release.
+
+To enable automatic download of lyrics, go to the 'Library' page in the settings, and scroll down to the 'Metadata' section. From there, enable 'Auto download metadata', and you're done.
