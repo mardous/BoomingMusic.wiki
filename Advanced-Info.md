@@ -2,9 +2,7 @@
 
 ## 🔐 Permissions
 
-Only essential permissions are requested.
-
-The table below goes into detail on why each permission is required.
+Only essential permissions are requested, and their necessity is explained in detail below.
 
 | Permission                   | Description                                                                                 | Android version |
 |------------------------------|---------------------------------------------------------------------------------------------|-----------------|
