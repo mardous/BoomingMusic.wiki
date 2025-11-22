@@ -1,6 +1,6 @@
 - [🏡 Home](https://github.com/mardous/BoomingMusic/wiki)
 - [🦾 Advanced Info](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info)
-  - [🔒 Permissions](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-permissions)
+  - [🔐 Permissions](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-permissions)
   - [🎧 Supported Formats](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-supported-formats)
   - [💻 Tech Stack](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-tech-stack)
 - [❓️ FAQ](https://github.com/mardous/BoomingMusic/wiki/FAQ)
