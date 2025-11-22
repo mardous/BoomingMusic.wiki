@@ -1,4 +1,9 @@
-Booming Music utilizes the latest Android features and development practices to provide a modern and user-friendly experience.
+**Booming Music** utilizes the latest Android features and development practices to provide a modern and user-friendly experience.
+
+## 💻 Tech Stack
+
+> [!NOTE]
+> While some aspects of Booming Music are still using older development techniques, it is continuously evolving to keep up to date with the latest Android changes.
 
 Our tech stack is outlined below:
 
@@ -14,4 +19,9 @@ Our tech stack is outlined below:
 | 🎨 Design               | Material 3 / Material You                                      |
 | 🗣️ Language            | Kotlin                                                         |
 
-While some aspects of Booming Music is still using older development techniques, it is continuously evolving to keep up to date with the latest Android changes.
+***
+
+## 🎧 Supported Formats
+
+Booming Music uses [Media3](https://developer.android.com/media/media3) for audio playback. See [ExoPlayer’s supported formats](https://developer.android.com/media/media3/exoplayer/supported-formats) for complete details.
+
