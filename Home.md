@@ -1,6 +1,4 @@
-# Welcome!
-
-Booming Music is a modern Android music player built with Material 3 and powered by Media3, offering rich features and a smooth listening experience.
+**Booming Music** is a modern Android music player built with Material 3 and powered by Media3, offering rich features and a smooth listening experience.
 
 ## In This Wiki
 
