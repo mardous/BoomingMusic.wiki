@@ -31,6 +31,17 @@ Booming Music uses [Media3](https://developer.android.com/media/media3) for audi
 
 ***
 
+## 🚘 Android Auto Setup
+
+If Booming Music doesn’t appear in Android Auto:
+
+1. Open **Android Auto settings**.
+2. Scroll down and tap the **version number** several times to enable developer mode.
+3. Open **Developer settings** from the top-right menu.
+4. Enable **Unknown sources**.
+
+***
+
 ## 💻 Tech Stack
 
 > [!NOTE]
