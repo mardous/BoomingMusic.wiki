@@ -25,12 +25,6 @@ If you still have questions about the permissions requested by the app, or if we
 
 ***
 
-## 🎧 Supported Formats
-
-Booming Music uses [Media3](https://developer.android.com/media/media3) for audio playback. See [ExoPlayer’s supported formats](https://developer.android.com/media/media3/exoplayer/supported-formats) for complete details.
-
-***
-
 ## 🚘 Android Auto Setup
 
 If Booming Music doesn’t appear in Android Auto:
@@ -39,6 +33,12 @@ If Booming Music doesn’t appear in Android Auto:
 2. Scroll down and tap the **version number** several times to enable developer mode.
 3. Open **Developer settings** from the top-right menu.
 4. Enable **Unknown sources**.
+
+***
+
+## 🎧 Supported Formats
+
+Booming Music uses [Media3](https://developer.android.com/media/media3) for audio playback. See [ExoPlayer’s supported formats](https://developer.android.com/media/media3/exoplayer/supported-formats) for complete details.
 
 ***
 
