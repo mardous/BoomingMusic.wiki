@@ -1,14 +1,3 @@
-## 🚘 Android Auto Setup
-
-If Booming Music doesn’t appear in Android Auto:
-
-1. Open **Android Auto settings**.
-2. Scroll down and tap the **version number** several times to enable developer mode.
-3. Open **Developer settings** from the top-right menu.
-4. Enable **Unknown sources**.
-
-***
-
 ## 🔄 Converting ID3v2.4 to ID3v2.3
 
 There are various methods to convert ID3v2.4 tags to ID3v2.3, but for simplicity, you can use kid3 from [F-Droid](https://f-droid.org/packages/net.sourceforge.kid3/) or the [desktop version](https://kid3.kde.org/).
