@@ -6,5 +6,4 @@
   - [💻 Tech Stack](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-tech-stack)
 - [❓️ FAQ](https://github.com/mardous/BoomingMusic/wiki/FAQ)
 - [📦 Miscellaneous](https://github.com/mardous/BoomingMusic/wiki/Miscellaneous)
-  - [🚘 Android Auto Setup](https://github.com/mardous/BoomingMusic/wiki/Miscellaneous#-android-auto-setup)
   - [🔄 Converting ID3v2.4 to ID3v2.3](https://github.com/mardous/BoomingMusic/wiki/Miscellaneous#-converting-id3v24-to-id3v23)
