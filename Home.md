@@ -10,11 +10,11 @@ A modern Android music player built with Material 3 and powered by Media3, offer
 
 ***
 
+- [❓️ FAQ](https://github.com/mardous/BoomingMusic/wiki/FAQ)
 - [🦾 Advanced Info](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info)
   - [🔐 Permissions](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-permissions)
   - [🚘 Android Auto Setup](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-android-auto-setup)
   - [🎧 Supported Formats](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-supported-formats)
   - [💻 Tech Stack](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-tech-stack)
-- [❓️ FAQ](https://github.com/mardous/BoomingMusic/wiki/FAQ)
 - [📦 Miscellaneous](https://github.com/mardous/BoomingMusic/wiki/Miscellaneous)
   - [🔄 Converting ID3v2.4 to ID3v2.3](https://github.com/mardous/BoomingMusic/wiki/Miscellaneous#-converting-id3v24-to-id3v23)
