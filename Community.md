@@ -24,16 +24,16 @@ If you'd like to become a part of the team, feel free to make a contribution. Co
       <sub>Owner / Lead Developer</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/TheTerminatorOfProgramming">
-        <img src="https://github.com/TheTerminatorOfProgramming.png?size=160" width="120" alt="TheTerminatorOfProgramming"/><br />
-        <strong>TheTerminatorOfProgramming</strong><br />
-      </a>
-      <sub>Developer</sub>
-    </td>
-    <td align="center">
       <a href="https://github.com/raycadle">
         <img src="https://github.com/raycadle.png?size=160" width="120" alt="raycadle"/><br />
         <strong>Ray Cadle</strong><br />
+      </a>
+      <sub>Developer / Maintainer</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/TheTerminatorOfProgramming">
+        <img src="https://github.com/TheTerminatorOfProgramming.png?size=160" width="120" alt="TheTerminatorOfProgramming"/><br />
+        <strong>TheTerminatorOfProgramming</strong><br />
       </a>
       <sub>Developer</sub>
     </td>
