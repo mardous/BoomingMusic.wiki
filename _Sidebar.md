@@ -1,4 +1,5 @@
 - [🏡 Home](https://github.com/mardous/BoomingMusic/wiki)
+- [💬 Community](https://github.com/mardous/BoomingMusic/wiki/Community)
 - [❓️ FAQ](https://github.com/mardous/BoomingMusic/wiki/FAQ)
 - [🦾 Advanced Info](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info)
   - [🔐 Permissions](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-permissions)
