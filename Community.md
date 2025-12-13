@@ -55,7 +55,7 @@ If you'd like to become a part of the team, feel free to make a contribution. Co
       <img src="https://github.com/SifouByte.png?size=80" width="80" alt="SifouByte" />
     </td>
     <td>
-      <a href="https://github.com/HackZy01"><strong>Seif Eddine Gadi</strong><br /></a>
+      <a href="https://github.com/SifouByte"><strong>Seif Eddine Gadi</strong><br /></a>
       <sub>Contributor</sub>
     </td>
   </tr>
@@ -65,6 +65,15 @@ If you'd like to become a part of the team, feel free to make a contribution. Co
     </td>
     <td>
       <a href="https://github.com/SamarV-121"><strong>ѕαмαя νιѕρυтє</strong><br /></a>
+      <sub>Contributor</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="80">
+      <img src="https://github.com/drago-bit.png?size=80" width="80" alt="Draco" />
+    </td>
+    <td>
+      <a href="https://github.com/drago-bit"><strong>Draco</strong><br /></a>
       <sub>Contributor</sub>
     </td>
   </tr>
