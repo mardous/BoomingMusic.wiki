@@ -1,3 +1,15 @@
+## Why can't I see some songs in the library?
+
+By default, Booming Music ignores songs shorter than 60 seconds. You can change this in Settings > Library.
+
+If the songs still aren't appearing and you've already checked that it's not a problem with the app's filters, you might need to force Android to scan the media. This isn't usually necessary, but under certain circumstances, Android might not have done so. In that case, you'll need to perform the scan yourself. To do this, go to any page in the library and, in the upper right corner, tap the three-dot menu and select "Scan media."
+
+If the songs still don't appear, you can restart your device and check if they're detected in other apps. If not, it could be due to a corrupted file or an incompatible format. For more information on supported formats, please see [this page](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-supported-formats).
+
+## Why aren't some songs playing?
+
+There are several causes for playback errors in the app; however, the most common are corrupted files or incompatible formats. Booming Music uses Media3 for media playback; see [this page](https://developer.android.com/media/media3/exoplayer/supported-formats) for more information on the audio formats supported by Media3.
+
 ## Why do some songs show the wrong or repeated album artwork?
 
 By default, Booming Music pulls album covers from the Android MediaStore, matching them to the album each song belongs to. That means all tracks from the same album will share the same image, which helps save resources and keeps the app running smoothly.  
