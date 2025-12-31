@@ -21,6 +21,14 @@ If you’d rather see the embedded artwork, open Settings > Library, scroll to t
 
 Android's MediaStore isn't capable of reading some ID3v2.4 tags. Only ID3v2.4 tags are fully supported. See [here](https://github.com/mardous/BoomingMusic/wiki/Miscellaneous#converting-id3v24-to-id3v23) for instructions.
 
+## Why aren’t the visual effects working in the lyrics view?
+
+First, please note that advanced visual effects only work in the full-screen lyrics view. Other factors that may prevent these effects from appearing include:
+
+- **Battery Saver**: When enabled, Booming automatically reduces visual effects to save power.
+- **Canvas Not Available**: If the Canvas isn't appearing despite being enabled, the track might not have one, or there could be a temporary issue with our service. Booming connects to our API to fetch data like lyrics and Canvas assets; if our backend experiences downtime, it may affect the display.
+- **Device Incompatibility**: Some effects may not be available on all devices due to variations in Android versions or manufacturer-specific software.
+
 ## Aren't lyrics supposed to be downloaded automatically?
 
 Yes, they are, but not in the F-Droid release, only the Github release.
