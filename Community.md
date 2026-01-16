@@ -77,6 +77,15 @@ If you'd like to become a part of the team, feel free to make a contribution. Co
       <sub>Contributor</sub>
     </td>
   </tr>
+  <tr>
+    <td width="80">
+      <img src="https://github.com/henlo-birb.png?size=80" width="80" alt="Draco" />
+    </td>
+    <td>
+      <a href="https://github.com/henlo-birb"><strong>Vriska Weaver</strong><br /></a>
+      <sub>Contributor</sub>
+    </td>
+  </tr>
 </table>
 
 ### Beta testers
