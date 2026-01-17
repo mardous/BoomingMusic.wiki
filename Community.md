@@ -35,12 +35,12 @@ If you'd like to become a part of the team, feel free to make a contribution. Co
         <img src="https://github.com/raycadle.png?size=100" width="100" alt="raycadle"/><br />
         <strong>Ray Cadle</strong>
       </a><br />
-      <sub>Developer / Maintainer</sub>
+      <sub>Developer</sub>
     </td>
     <td align="center" width="33%">
       <a href="https://github.com/TheTerminatorOfProgramming">
         <img src="https://github.com/TheTerminatorOfProgramming.png?size=100" width="100" alt="TheTerminatorOfProgramming"/><br />
-        <strong>TheTerminator<br/>OfProgramming</strong>
+        <strong>TTOP</strong>
       </a><br />
       <sub>Developer</sub>
     </td>
