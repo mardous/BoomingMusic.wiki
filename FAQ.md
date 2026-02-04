@@ -26,7 +26,6 @@ Android's MediaStore isn't capable of reading some ID3v2.4 tags. Only ID3v2.4 ta
 First, please note that advanced visual effects only work in the full-screen lyrics view. Other factors that may prevent these effects from appearing include:
 
 - **Battery Saver**: When enabled, Booming automatically reduces visual effects to save power.
-- **Canvas Not Available**: If the Canvas isn't appearing despite being enabled, the track might not have one, or there could be a temporary issue with our service. Booming connects to our API to fetch data like lyrics and Canvas assets; if our backend experiences downtime, it may affect the display.
 - **Device Incompatibility**: Some effects may not be available on all devices due to variations in Android versions or manufacturer-specific software.
 
 ## Aren't lyrics supposed to be downloaded automatically?
