@@ -97,36 +97,37 @@ To the users who supported us during the private beta phase of the app, thank yo
   <tr>
     <td valign="top" style="border:0;">
       <ul>
+        <li><a href="https://github.com/cromaguy">Anjishnu Nandi</a></li>
         <li><a href="https://github.com/fireandfuel">Ashnu</a></li>
         <li>BlackSparkz</li>
         <li>Bryan</li>
         <li><a href="https://github.com/drago-bit">Draco</a></li>
         <li><a href="https://github.com/Error-Cezar">Error-Cezar</a></li>
-        <li>EVOLUTION</li>
       </ul>
     </td>
     <td valign="top" style="border:0;">
       <ul>
+        <li>EVOLUTION</li>
         <li><a href="https://github.com/GhOJOsatoru">GhOJO satoru</a></li>
         <li>Incredibleeee</li>
         <li>Lenard Felix</li>
         <li>Luan</li>
         <li>MoisesXD</li>
-        <li>naaK</li>
       </ul>
     </td>
     <td valign="top" style="border:0;">
       <ul>
+        <li>naaK</li>
         <li>neptune</li>
         <li><a href="https://github.com/pkhom">Pavlo Khomenko</a></li>
         <li>rAsC</li>
         <li>Rogier Armenta</li>
         <li>Sachar04</li>
-        <li><a href="https://github.com/1sad">sad</a></li>
       </ul>
     </td>
     <td valign="top" style="border:0;">
       <ul>
+        <li><a href="https://github.com/1sad">sad</a></li>
         <li><a href="https://github.com/SagXD">SagXD</a></li>
         <li><a href="https://github.com/TheHHR">TheHHR</a></li>
         <li><a href="https://github.com/VanzMaxy">Vanz Nightly</a></li>
