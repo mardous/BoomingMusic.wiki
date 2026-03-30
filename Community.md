@@ -30,31 +30,40 @@ If you'd like to become a part of the team, feel free to make a contribution. Co
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://github.com/raycadle">
         <img src="https://github.com/raycadle.png?size=100" width="100" alt="raycadle"/><br />
         <strong>Ray Cadle</strong>
       </a><br />
       <sub>Developer</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://github.com/TheTerminatorOfProgramming">
         <img src="https://github.com/TheTerminatorOfProgramming.png?size=100" width="100" alt="TheTerminatorOfProgramming"/><br />
         <strong>TTOP</strong>
       </a><br />
       <sub>Developer</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <a href="https://github.com/HackZy01">
         <img src="https://github.com/HackZy01.png?size=100" width="100" alt="HackZy01"/><br />
         <strong>Dawid</strong>
       </a><br />
       <sub>Designer</sub>
     </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/cromaguy">
+        <img src="https://github.com/cromaguy.png?size=100" width="100" alt="Anjishnu Nandi"/><br />
+        <strong>Anjishnu Nandi</strong>
+      </a><br />
+      <sub>Project Rhythm Collab</sub>
+    </td>
   </tr>
 </table>
 
 ### Community Contributors
+
+*This list only includes code contributions. For a complete list that includes translators, please visit [this page](https://github.com/mardous/BoomingMusic/graphs/contributors).*
 
 <table>
   <tr>
@@ -83,6 +92,13 @@ If you'd like to become a part of the team, feel free to make a contribution. Co
       <a href="https://github.com/henlo-birb">
         <img src="https://github.com/henlo-birb.png?size=80" width="80" alt="Vriska" /><br />
         <strong>Vriska Weaver</strong>
+      </a><br />
+      <sub>Contributor</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/evanofficial">
+        <img src="https://github.com/evanofficial.png?size=80" width="80" alt="Evan Sarkar" /><br />
+        <strong>Evan Sarkar</strong>
       </a><br />
       <sub>Contributor</sub>
     </td>
