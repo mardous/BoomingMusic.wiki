@@ -49,4 +49,4 @@ Booming Music offers full support for external DSPs. However, sometimes issues m
 
 It's known that on some device models (for example, certain Motorola models), the audio cuts out or its volume drops drastically when the Bass Boost effect is activated. This is mainly due to implementation problems from some manufacturers.
 
-If this happens, change the equalizer engine to "Legacy Engine." To do this, go to the Equalizer, tap the three dots in the upper right corner, and then select "Set EQ engine".
+If this happens, change the equalizer engine to "Legacy Engine". To do this, go to the Equalizer, tap the three dots in the upper right corner, and then select "Set EQ engine".
