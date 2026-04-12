@@ -16,7 +16,7 @@ If you’d rather see the embedded artwork, open Settings > Library, scroll to t
 
 ## Why is the year not showing on some albums/songs, but it is showing in the tag editor?
 
-Android's MediaStore isn't capable of reading some ID3v2.4 tags. Only ID3v2.4 tags are fully supported. See [here](https://github.com/mardous/BoomingMusic/wiki/Miscellaneous#converting-id3v24-to-id3v23) for instructions.
+Android's MediaStore isn't capable of reading some ID3v2.4 tags. Only ID3v2.3 tags are fully supported. See [here](https://github.com/mardous/BoomingMusic/wiki/Miscellaneous#converting-id3v24-to-id3v23) for instructions.
 
 # 🎧 Playback
 
