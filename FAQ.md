@@ -1,79 +1,52 @@
-# ❓ Frequently Asked Questions
-
-Find answers to common questions about Booming Music's library, playback, and customization.
-
----
-
 # 🎵 Library
-
 ## Why can't I see some songs in the library?
 
-By default, Booming Music ignores songs shorter than 60 seconds. You can change this in **Settings > Library**.
+By default, Booming Music ignores songs shorter than 60 seconds. You can change this in Settings > Library.
 
-If the songs still aren't appearing:
-1. Go to any page in the library.
-2. Tap the **three-dot menu** in the upper right corner.
-3. Select **"Scan media"**.
+If the songs still aren't appearing and you've already checked that it's not a problem with the app's filters, you might need to force Android to scan the media. This isn't usually necessary, but under certain circumstances, Android might not have done so. In that case, you'll need to perform the scan yourself. To do this, go to any page in the library and, in the upper right corner, tap the three-dot menu and select "Scan media."
 
-> [!TIP]
-> If they still don't appear after a scan, try restarting your device. If the problem persists, the file might be corrupted or in an unsupported format. See [Supported Formats](Advanced-Info#-supported-formats).
+If the songs still don't appear, you can restart your device and check if they're detected in other apps. If not, it could be due to a corrupted file or an incompatible format. For more information on supported formats, please see [this page](https://github.com/mardous/BoomingMusic/wiki/Advanced-Info#-supported-formats).
 
 ## Why do some songs show the wrong or repeated album artwork?
 
-By default, Booming Music pulls album covers from the Android MediaStore to save resources. This means all tracks from the same album share the same image.
+By default, Booming Music pulls album covers from the Android MediaStore, matching them to the album each song belongs to. That means all tracks from the same album will share the same image, which helps save resources and keeps the app running smoothly.  
+Because of this, the app doesn’t use the artwork that might be embedded inside the audio files themselves.  
 
-> [!NOTE]
-> If you prefer to see artwork embedded inside each audio file, go to **Settings > Library** and enable **“Ignore MediaStore covers”**, then restart the app.
+If you’d rather see the embedded artwork, open Settings > Library, scroll to the bottom, and switch on “Ignore MediaStore covers”. After that, just restart the app and your changes will take effect.
 
 ## Why is the year not showing on some albums/songs, but it is showing in the tag editor?
 
-Android's MediaStore has limited support for **ID3v2.4** tags. **ID3v2.3** tags are fully supported.
-
-> [!IMPORTANT]
-> Check our [conversion guide](Miscellaneous#-converting-id3v24-to-id3v23) if you need to fix your tags.
-
----
+Android's MediaStore isn't capable of reading some ID3v2.4 tags. Only ID3v2.3 tags are fully supported. See [here](https://github.com/mardous/BoomingMusic/wiki/Miscellaneous#converting-id3v24-to-id3v23) for instructions.
 
 # 🎧 Playback
 
 ## Why aren't some songs playing?
 
-Most playback errors are caused by corrupted files or incompatible formats. Booming Music uses **Media3**.
-
-> [!TIP]
-> You can check the [official Media3 documentation](https://developer.android.com/media/media3/exoplayer/supported-formats) for a full list of supported codecs.
-
----
+There are several causes for playback errors in the app; however, the most common are corrupted files or incompatible formats. Booming Music uses Media3 for media playback; see [this page](https://developer.android.com/media/media3/exoplayer/supported-formats) for more information on the audio formats supported by Media3.
 
 # 📜 Lyrics
 
 ## Why aren’t the visual effects working in the lyrics view?
 
-Advanced visual effects only work in the **full-screen lyrics view**. They may also be disabled due to:
+First, please note that advanced visual effects only work in the full-screen lyrics view. Other factors that may prevent these effects from appearing include:
 
-- **Battery Saver**: Booming automatically reduces effects to save power.
-- **Device Incompatibility**: Some effects require specific hardware/software capabilities.
+- **Battery Saver**: When enabled, Booming automatically reduces visual effects to save power.
+- **Device Incompatibility**: Some effects may not be available on all devices due to variations in Android versions or manufacturer-specific software.
 
 ## Aren't lyrics supposed to be downloaded automatically?
 
-Yes, but this feature is variant-specific:
-- **Standard (GitHub)**: Supports automatic metadata and lyrics download.
-- **F-Droid**: Limited functionality to comply with FOSS policies.
+Yes, they are, but not in the F-Droid release, only the Github release.
 
-> [!NOTE]
-> To enable this, go to **Settings > Library > Metadata** and switch on **'Auto download metadata'**.
-
----
+To enable automatic download of lyrics, go to the 'Library' page in the settings, and scroll down to the 'Metadata' section. From there, enable 'Auto download metadata', and you're done.
 
 # 🎛️ Equalizer
 
 ## Why do some external DSPs not work or only work partially?
 
-If you use an external DSP (like Wavelet or Viper4Android), make sure to **disable Booming Music's built-in equalizer** to avoid processing conflicts.
+Booming Music offers full support for external DSPs. However, sometimes issues may arise, such as the inability to apply sound effects or equalization from an external DSP. If this happens, be sure to disable Booming Music's built-in equalizer, otherwise, conflicts will occur when applying sound effects.
 
 ## Why does the audio cut out when using BassBoost?
 
-On some devices (e.g., certain Motorola models), the system's audio implementation may conflict with Bass Boost.
+It's known that on some device models (for example, certain Motorola models), the audio cuts out or its volume drops drastically when the Bass Boost effect is activated. This is mainly due to implementation problems from some manufacturers.
 
-> [!TIP]
-> If this happens, change the engine: **Equalizer > Three-dots > Set EQ engine > Legacy Engine**.
+If this happens, change the equalizer engine to "Legacy Engine". To do this, go to the Equalizer, tap the three dots in the upper right corner, and then select "Set EQ engine".
