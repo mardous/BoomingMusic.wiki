@@ -1,8 +1,12 @@
-**Booming Music** utilizes the latest Android features and development practices to provide a smooth, modern, and user-friendly experience.
+# 🦾 Advanced Information
+
+Technical details about permissions, setup, and the technology behind Booming Music.
+
+---
 
 ## 🔐 Permissions
 
-Only essential permissions are requested, and their necessity is explained in detail below.
+We only request permissions that are strictly necessary for the app's functionality.
 
 | Permission                   | Description                                                                                 | Android version |
 |------------------------------|---------------------------------------------------------------------------------------------|-----------------|
@@ -21,43 +25,47 @@ Only essential permissions are requested, and their necessity is explained in de
 | **MODIFY\_AUDIO\_SETTINGS**  | Required to apply audio effects and control volume from within the app.                     | All             |
 | **WAKE\_LOCK**               | Prevents the device from sleeping during playback.                                          | All             |
 
-If you still have questions about the permissions requested by the app, or if we have missed placing any on this list, feel free to contact us through this email: mardous.contact@gmail.com
+> [!NOTE]
+> **Privacy First:** Booming Music does not collect or share any personal data. Internet access is only used for metadata fetching and update checks.
 
-***
+---
 
 ## 🚘 Android Auto Setup
 
-If Booming Music doesn’t appear in Android Auto:
+If Booming Music doesn’t appear in your car's dashboard, you may need to enable "Unknown Sources" in the Android Auto Developer Settings.
 
 1. Open **Android Auto settings**.
-2. Scroll down and tap the **version number** several times to enable developer mode.
+2. Scroll to the bottom and tap **Version** 10 times.
 3. Open **Developer settings** from the top-right menu.
 4. Enable **Unknown sources**.
 
-***
+---
 
 ## 🎧 Supported Formats
 
-Booming Music uses [Media3](https://developer.android.com/media/media3) for audio playback. See [ExoPlayer’s supported formats](https://developer.android.com/media/media3/exoplayer/supported-formats) for complete details.
+Booming Music leverages the power of **Media3**. See [ExoPlayer’s supported formats](https://developer.android.com/media/media3/exoplayer/supported-formats) for complete details.
 
-***
+> [!TIP]
+> While most formats are supported, we recommend **FLAC** or **MP3 (320kbps)** for the best balance between quality and performance.
+
+---
 
 ## 💻 Tech Stack
 
-> [!NOTE]
-> While some aspects of Booming Music are still using older development techniques, it is continuously evolving to keep up to date with the latest Android changes.
+Modern technologies for a modern experience.
 
-Our tech stack is outlined below:
+| Layer                      | Technology                                 |
+|:---------------------------|:-------------------------------------------|
+| **Audio Engine**           | [Media3 ExoPlayer](https://developer.android.com/media/media3)                    |
+| **UI Framework**           | Jetpack Compose + Android Views            |
+| **Architecture**           | MVVM + Repository Pattern                  |
+| **Dependency Injection**   | [Koin](https://insert-koin.io/)                                |
+| **Persistence**            | Room Database                              |
+| **Async**                  | Kotlin Coroutines & Flow                   |
+| 🖼️ Image Loading          | [Coil](https://coil-kt.github.io/coil/)     |
 
-| Layer                   | Technology                                                     |
-|:------------------------|:---------------------------------------------------------------|
-| 🎧 Audio Engine         | [Media3 ExoPlayer](https://developer.android.com/media/media3) |
-| 🧱 Architecture         | MVVM + Repository Pattern                                      |
-| 💾 Persistence          | Room Database                                                  |
-| ⚙️ Dependency Injection | [Koin](https://insert-koin.io/)                                |
-| 🧵 Async                | Kotlin Coroutines & Flow                                       |
-| 🧩 UI                   | Android Views + Jetpack Compose (hybrid)                       |
-| 🖼️ Image Loading        | [Coil](https://coil-kt.github.io/coil/)                        |
-| 🎨 Design               | Material 3 / Material You                                      |
-| 🗣️ Language            | Kotlin                                                         |
+---
 
+<div align="center">
+  <sub>For any technical inquiries, contact: mardous.contact@gmail.com</sub>
+</div>
