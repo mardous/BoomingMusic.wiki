@@ -6,11 +6,11 @@ Follow this guide to choose the best version of Booming Music for your device.
 
 ### 1️⃣ Choose your Variant
 
-| Feature | Standard (GitHub) | F-Droid |
+| Feature | Normal (GitHub) | F-Droid |
 | :--- | :--- | :--- |
 | **Updates** | **Instant:** Built-in OTA updater. | Managed by F-Droid client. |
 | **Lyrics/Metadata** | **Automatic:** Full network features. | Limited / Manual. |
-| **Last.fm** | Supported out of the box. | Not available. |
+| **Scrobbling** | Last.fm & ListenBrainz. | ListenBrainz only. |
 
 > [!TIP]
 > **Recommended:** The **Standard** variant offers the most complete experience with automated features.
