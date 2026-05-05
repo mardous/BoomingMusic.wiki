@@ -70,47 +70,9 @@ If you'd like to become a part of the team, feel free to make a contribution. Co
 
 ### Community Contributors
 
-*This list only includes code contributions. For a complete list that includes translators, please visit [this page](https://github.com/mardous/BoomingMusic/graphs/contributors).*
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/SifouByte">
-        <img src="https://github.com/SifouByte.png?size=80" width="80" alt="SifouByte" /><br />
-        <strong>Seif Eddine Gadi</strong>
-      </a><br />
-      <sub>Contributor</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/SamarV-121">
-        <img src="https://github.com/SamarV-121.png?size=80" width="80" alt="SamarV-121" /><br />
-        <strong>ѕαмαя νιѕρυтє</strong>
-      </a><br />
-      <sub>Contributor</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/drago-bit">
-        <img src="https://github.com/drago-bit.png?size=80" width="80" alt="Draco" /><br />
-        <strong>Draco</strong>
-      </a><br />
-      <sub>Contributor</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/henlo-birb">
-        <img src="https://github.com/henlo-birb.png?size=80" width="80" alt="Vriska" /><br />
-        <strong>Vriska Weaver</strong>
-      </a><br />
-      <sub>Contributor</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/evanofficial">
-        <img src="https://github.com/evanofficial.png?size=80" width="80" alt="Evan Sarkar" /><br />
-        <strong>Evan Sarkar</strong>
-      </a><br />
-      <sub>Contributor</sub>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/mardous/BoomingMusic/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=mardous/BoomingMusic" alt="Contributors"/>
+</a>
 
 ### Beta testers
 
