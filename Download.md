@@ -6,44 +6,36 @@ Follow this guide to choose the best version of Booming Music for your device.
 
 ### 1️⃣ Choose your Variant
 
-| Feature | Normal (GitHub) | F-Droid |
+| Feature | GitHub | F-Droid |
 | :--- | :--- | :--- |
-| **Updates** | **Instant:** Built-in OTA updater. | Managed by F-Droid client. |
-| **Lyrics/Metadata** | **Automatic:** Full network features. | Limited / Manual. |
+| **Updates** | Built-in OTA updater. | Managed by F-Droid client. |
+| **Lyrics/Metadata** | Full network features. | Limited / Manual. |
 | **Scrobbling** | Last.fm & ListenBrainz. | ListenBrainz only. |
-
-> [!TIP]
-> **Recommended:** The **Standard** variant offers the most complete experience with automated features.
 
 ---
 
 ### 2️⃣ Choose the right APK (ABI)
 
-To optimize performance and reduce file size, Booming is divided by architecture.
+To optimize performance and reduce file size, Booming offers specific builds for different device architectures.
 
-- 📱 **`arm64-v8a`**: **Most common.** For modern 64-bit devices (2016+). Best performance.
+- 📱 **`arm64-v8a`**: **Most common.** For modern 64-bit devices (Android 5.0+). Best performance.
 - 📱 **`armeabi-v7a`**: For older 32-bit devices.
-- 💻 **`x86` / `x86_64`**: Primarily for Emulators or specialized tablets.
-- 🌏 **`universal`**: Works on **all** devices. 
+- 💻 **`x86` / `x86_64`**: Primarily for Android Emulators.
+- 🌏 **`universal`**: Compatible with **all** platforms. 
 
 > [!IMPORTANT]
-> **Not sure?** Download the **`universal`** APK. It's larger but guaranteed to work on any device.
+> **Not sure?** Download the **`universal`** APK. It includes all libraries and is guaranteed to work on any device.
 
 ---
 
-### 🔍 How to check your architecture?
+### 🔍 How to check your device architecture?
 
-If you want to download the specific APK for your hardware, you can check it here:
+> [!WARNING]
+> This option is intended for **advanced users**.
 
-#### Method A: Using an App
-Download **DevCheck** or **CPU-Z** and look for "Architecture" or "Instruction Set".
+If you want to save space and download the specific APK for your hardware, you can verify your architecture.
 
-#### Method B: Via ADB
 Run the following command in your terminal:
+
 ```bash
 adb shell getprop ro.product.cpu.abi
-```
-
----
-
-*Need more help? [Open an Issue](https://github.com/mardous/BoomingMusic/issues) or join our [Community](Community).*
