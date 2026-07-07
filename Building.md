@@ -41,7 +41,9 @@ storeFile=/path/to/your/keystore.jks
 ```
 
 ### 2. Last.fm Integration (not available for the F-Droid variant)
-The GitHub and PlayStore versions require Last.fm API credentials to enable scrobbling. You can provide these in your `local.properties` file (located in the root directory). You can still build the app if they are not defined, but scrobbling functionality via Last.fm will not be available.
+The GitHub and Play Store versions require Last.fm API credentials to enable scrobbling. You can provide these in your `local.properties` file (located in the root directory).
+
+You can still build the app if they are not defined, but scrobbling functionality via Last.fm will not be available.
 
 This is how the contents of the `local.properties` file should look::
 
