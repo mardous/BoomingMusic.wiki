@@ -9,7 +9,7 @@ This guide provides step-by-step instructions on how to compile Booming Music fr
 Before you begin, ensure you have the following installed on your system:
 
 - **JDK 21**: Recommended for modern Android development.
-- **Android Studio**: The latest stable version (Quail 2 or newer).
+- **Android Studio**: The latest stable version (Quail 1 or newer).
 - **Android SDK**: Ensure you have the SDK platforms and tools for the target API level.
 - **Git**: To clone the repository.
 
@@ -31,7 +31,7 @@ cd BoomingMusic
 The project requires specific configuration files for full functionality and signing.
 
 ### 1. Signing (Keystore)
-The project uses keystore.properties for release builds. If missing, it falls back to debug signing. Create this file in the root directory:
+The project uses `keystore.properties` for release builds. If missing, it falls back to debug signing. Create this file in the root directory:
 
 ```properties
 keyAlias=your_alias
