@@ -1,5 +1,4 @@
 - [🏡 **Home**](Home)
-- [📥 **Download**](Download)
 - [💬 **Community**](Community)
 - [🛠️ **Build Instructions**](Building)
 - [❓️ **FAQ**](FAQ)
