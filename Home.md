@@ -31,8 +31,7 @@ A modern, high-performance Android music player built with **Material 3** and po
 
 Explore the wiki to learn more about Booming Music:
 
-- 📥 **[Download Guide](Download)**: Find the right version for your device.
-- ❓ **[FAQ](FAQ)**: Frequently asked questions about the library, playback, and more.
+- ❓  **[FAQ](FAQ)**: Frequently asked questions about the library, playback, and more.
 - 🦾 **[Advanced Info](Advanced-Info)**: Tech stack details, permissions, and specialized setup.
 - 💬 **[Community](Community)**: Connect with the developers and other users.
 - 🛠️ **[Build Instructions](Building)**: Learn how to compile Booming Music from sources.
