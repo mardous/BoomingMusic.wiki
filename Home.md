@@ -8,8 +8,6 @@
 
 A modern, high-performance Android music player built with **Material 3** and powered by **Media3**. Experience your library like never before with a smooth, intuitive, and feature-rich interface.
 
-[**Get Booming Music**](Download) • [**Join our Community**](Community) • [**FAQ**](FAQ)
-
 </div>
 
 ---
