@@ -30,35 +30,48 @@ If you'd like to become a part of the team, feel free to make a contribution. Co
 
 <table>
   <tr>
-    <td align="center" width="20%">
-      <a href="https://github.com/raycadle">
-        <img src="https://github.com/raycadle.png?size=100" width="100" alt="raycadle"/><br />
-        <strong>Ray Cadle</strong>
-      </a><br />
-      <sub>Developer</sub>
-    </td>
-    <td align="center" width="20%">
-      <a href="https://github.com/TheTerminatorOfProgramming">
-        <img src="https://github.com/TheTerminatorOfProgramming.png?size=100" width="100" alt="TheTerminatorOfProgramming"/><br />
-        <strong>TTOP</strong>
-      </a><br />
-      <sub>Developer</sub>
-    </td>
-    <td align="center" width="20%">
+    <td align="center" width="50%">
       <a href="https://github.com/HackZy01">
         <img src="https://github.com/HackZy01.png?size=100" width="100" alt="HackZy01"/><br />
         <strong>Dawid</strong>
       </a><br />
       <sub>Designer</sub>
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="50%">
+      <a href="https://github.com/lenardflx">
+        <img src="https://github.com/lenardflx.png?size=100" width="100" alt="Lenard Felix"/><br />
+        <strong>Lenard Felix</strong>
+      </a><br />
+      <sub>Web Developer</sub>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/TheTerminatorOfProgramming">
+        <img src="https://github.com/TheTerminatorOfProgramming.png?size=100" width="100" alt="TheTerminatorOfProgramming"/><br />
+        <strong>TTOP</strong>
+      </a><br />
+      <sub>Contributor</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/raycadle">
+        <img src="https://github.com/raycadle.png?size=100" width="100" alt="raycadle"/><br />
+        <strong>Ray Cadle</strong>
+      </a><br />
+      <sub>Contributor</sub>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="50%">
       <a href="https://github.com/cromaguy">
         <img src="https://github.com/cromaguy.png?size=100" width="100" alt="Anjishnu Nandi"/><br />
         <strong>Anjishnu Nandi</strong>
       </a><br />
-      <sub>Project Rhythm Collab</sub>
+      <sub>Rhythm's Lead Dev & Collab</sub>
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="50%">
       <a href="https://github.com/Paxsenix0">
         <img src="https://github.com/Paxsenix0.png?size=100" width="100" alt="Alex"/><br />
         <strong>Alex</strong>
