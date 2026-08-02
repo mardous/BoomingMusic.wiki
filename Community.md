@@ -65,13 +65,6 @@ If you'd like to become a part of the team, feel free to make a contribution. Co
 
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/cromaguy">
-        <img src="https://github.com/cromaguy.png?size=100" width="100" alt="Anjishnu Nandi"/><br />
-        <strong>Anjishnu Nandi</strong>
-      </a><br />
-      <sub>Rhythm's Lead Dev & Collab</sub>
-    </td>
-    <td align="center" width="50%">
       <a href="https://github.com/Paxsenix0">
         <img src="https://github.com/Paxsenix0.png?size=100" width="100" alt="Alex"/><br />
         <strong>Alex</strong>
