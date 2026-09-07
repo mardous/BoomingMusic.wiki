@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="160" height="160" alt="Booming Music icon" src="https://github.com/user-attachments/assets/3225c99d-a648-4a07-a0fc-01592fb4ce09"/>
+<img width="160" height="160" alt="Booming Music icon" src="https://raw.githubusercontent.com/mardous/BoomingMusic/refs/heads/master/metadata/en-US/images/icon.png"/>
 
 # Booming Music
 
